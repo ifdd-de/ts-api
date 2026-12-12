@@ -2,6 +2,13 @@
 
 The version scheme follows the other IFDD repositories: `YY.MM.N`.
 
+## [26.12.11] - 2026-12-11
+
+- Version aligned across all ifdd-de repositories (26.12.11).
+- `ifdd_ts_api_version` and `ifdd_ts_core_version` 26.12.11 (ifdd-ts-core with
+  FastAPI 0.167).
+- `.gitignore`: `wheels/*.whl`; only the placeholder of `wheels/` is versioned.
+
 ## [26.11.11] - 2026-11-24
 
 - Version aligned across all ifdd-de repositories: `ifdd_ts_api_version` and
