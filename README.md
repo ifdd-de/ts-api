@@ -24,7 +24,7 @@ repository.
 | Variable | Default | Meaning |
 |---|---|---|
 | `ifdd_ts_api_prj_name`, `ifdd_ts_api_prj_slug` | `IFDD TS API`, derived | name and directory |
-| `ifdd_ts_api_version`, `ifdd_ts_core_version` | `26.12.11`, `26.12.11` | instance version, required ts-core |
+| `ifdd_ts_api_version`, `ifdd_ts_core_version` | `26.12.12`, `26.12.12` | instance version, required ts-core |
 | `ifdd_ts_api_path` | `/tsapi` | path prefix on the host of Grafana |
 | `ifdd_ts_api_url` | `https://ts.example.org/tsapi` | public URL; must be `https://` + `ifdd_ts_host` + `ifdd_ts_api_path` (checked) |
 | `ifdd_ts_api_port`, `ifdd_ts_api_max_workers`, `ifdd_ts_api_log_level` | `8093`, `2`, `info` | uvicorn |
@@ -33,7 +33,7 @@ repository.
 | `ifdd_ts_api_oidc_client_id` | `ifdd-ts-api` | audience and client of the roles (shared with keycloak) |
 | `ifdd_ts_api_role_read`, `ifdd_ts_api_role_write` | `ifdd_ts_ro`, `ifdd_ts_rw` | roles (shared with keycloak) |
 | `ifdd_ts_host`, `ifdd_ts_ingest_network` | | shared with ts |
-| `ifdd_proxy_network`, `ifdd_oidc_realm`, `ifdd_type_url`, `ifdd_context_root`, `ifdd_registry_url` | | shared |
+| `ifdd_proxy_network`, `ifdd_oidc_realm`, `ifdd_type_url`, `ifdd_unit_url`, `ifdd_context_root`, `ifdd_registry_url` | | shared |
 
 The pre-generation hook rejects values that would render but not work.
 

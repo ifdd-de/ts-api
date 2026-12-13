@@ -8,9 +8,10 @@
 | Docker mit Compose | die API läuft als ein Container |
 | die externen Netze `{{ cookiecutter.ifdd_proxy_network }}` und `{{ cookiecutter.ifdd_ts_ingest_network }}` | Route des Proxys und Aufrufe über den Proxy; VictoriaMetrics |
 | eine laufende ifdd-ts-Instanz, deren VictoriaMetrics in `{{ cookiecutter.ifdd_ts_ingest_network }}` hängt | die API speichert selbst nichts |
-| der Proxy führt `{{ cookiecutter.ifdd_ts_host }}`, den Keycloak-Host und den type-Host in `ifdd_proxy_internal_hosts` | im Container müssen diese Namen zu Traefik führen |
+| der Proxy führt `{{ cookiecutter.ifdd_ts_host }}`, den Keycloak-Host, den type-Host und den unit-Host in `ifdd_proxy_internal_hosts` | im Container müssen diese Namen zu Traefik führen |
 | ein Keycloak-Realm `{{ cookiecutter.ifdd_oidc_realm }}` mit dem Client `{{ cookiecutter.ifdd_ts_api_oidc_client_id }}` und seinen Rollen | Rollen und Store-Muster der Aufrufer |
 | eine type-Instanz unter `{{ cookiecutter.ifdd_type_url }}` | die Vokabulare, gegen die jedes Sample geprüft wird |
+| eine unit-Instanz unter `{{ cookiecutter.ifdd_unit_url }}` | Umrechnungen, wenn ein Wert in einer anderen Einheit kommt als die Grenzen seiner Eigenschaft |
 | `ifdd-ts-core` auf PyPI oder das Wheel eines unveröffentlichten Builds in `wheels/` | das Image installiert die Laufzeit, ein Wheel in `wheels/` zuerst |
 | das CA-Zertifikat des Proxys in `certs/` | das Image muss dem Zertifikat des Proxys vertrauen |
 

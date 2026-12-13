@@ -19,7 +19,9 @@ in den System-Speicher und läuft als Benutzer `tsapi` (uid 10001).
 | Instanz `{{ cookiecutter.ifdd_ts_api_version }}` | `pyproject.toml`, Image-Tag, `IFDD_TS_API_VERSION` in `.env` |
 | ts-core `~={{ cookiecutter.ifdd_ts_core_version }}` | `pyproject.toml` |
 
-Das Schema ist `JJ.MM.N`. Ein neues ts-core im selben Image verlangt einen
+Das Schema ist `JJ.MM.XY`: X ist die Variante (0 Entwicklung/Demo, 1 erste
+prod-Variante, …), Y der Versuch; Releases vor 26.11.11 folgten `JJ.MM.N`.
+Ein neues ts-core im selben Image verlangt einen
 Neubau des Images mit dem neuen Wheel.
 
 ## Freigabe

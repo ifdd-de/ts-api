@@ -28,9 +28,11 @@ IFDD_TS_ROLE_WRITE={{ cookiecutter.ifdd_ts_api_role_write }}
 # Store pattern of the development user (IFDD_TS_API_AUTH_ENABLED=false).
 IFDD_CONTEXT_ROOT={{ cookiecutter.ifdd_context_root }}
 
-# VictoriaMetrics on the ingest network, and the type service whose
-# vocabularies define the properties of the samples.
+# VictoriaMetrics on the ingest network, the type service whose
+# vocabularies define the properties of the samples, and the unit service
+# whose conversions turn a value into the unit of the bounds.
 IFDD_TS_VM_URL={{ cookiecutter.ifdd_ts_api_vm_url }}
 IFDD_TYPE_URL={{ cookiecutter.ifdd_type_url }}
+IFDD_UNIT_URL={{ cookiecutter.ifdd_unit_url }}
 # Most samples written or read, and most series listed, per request.
 IFDD_TS_MAX_ITEMS={{ cookiecutter.ifdd_ts_api_max_items }}

@@ -17,4 +17,5 @@ default_context:
   ifdd_proxy_network: "edge-net"
   ifdd_oidc_realm: "https://login.example.org/auth/realms/grid"
   ifdd_type_url: "https://type.grid.example.org/v2"
+  ifdd_unit_url: "https://unit.grid.example.org/v2"
   ifdd_context_root: "grid.example.org"

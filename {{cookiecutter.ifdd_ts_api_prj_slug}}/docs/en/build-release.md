@@ -19,7 +19,9 @@ and runs as user `tsapi` (uid 10001).
 | instance `{{ cookiecutter.ifdd_ts_api_version }}` | `pyproject.toml`, image tag, `IFDD_TS_API_VERSION` in `.env` |
 | ts-core `~={{ cookiecutter.ifdd_ts_core_version }}` | `pyproject.toml` |
 
-The scheme is `YY.MM.N`. A new ts-core in the same image needs a rebuild of
+The scheme is `YY.MM.XY`: X is the variant (0 development/demo, 1 first
+production variant, …), Y the attempt; releases before 26.11.11 followed
+`YY.MM.N`. A new ts-core in the same image needs a rebuild of
 the image with the new wheel.
 
 ## Release
