@@ -11,6 +11,7 @@
 | 422 `... is not below the type service` | `ifdd_property` must start with `{{ cookiecutter.ifdd_type_url }}/` |
 | 422 `defines no property` | the vocabulary of that namespace in the type service lacks the property; it is kept for `IFDD_TS_VOCABULARY_CACHE_TTL` seconds after a change |
 | 422 `unit ... is not applicable` | use one of the `qudt:applicableUnit` of the property |
+| 422 `no conversion for` / 502 `units ...` | the unit service lacks the conversion of the unit, or cannot be reached; needed only when the unit differs from the unit of the bounds (`qudt:hasUnit`) |
 | 422 `has no offset` / `finer than a millisecond` | send ISO 8601 with `Z` or `+hh:mm`, at most three decimals |
 | 502 `VictoriaMetrics ...` | VictoriaMetrics is not reachable at `{{ cookiecutter.ifdd_ts_api_vm_url }}`: is the ifdd-ts instance running and on `{{ cookiecutter.ifdd_ts_ingest_network }}`? |
 | 502 `vocabulary ...` | the type service is not reachable or answers with an error |

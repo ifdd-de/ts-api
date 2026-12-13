@@ -1,6 +1,19 @@
 # Changelog
 
-The version scheme follows the other IFDD repositories: `YY.MM.N`.
+The version scheme follows the other IFDD repositories: `YY.MM.XY`, X is the
+variant (0 development/demo, 1 first production variant, …), Y the attempt;
+releases before 26.11.11 followed `YY.MM.N`.
+
+## [26.12.12] - 2026-12-13
+
+- Version aligned across all ifdd-de repositories (26.12.12).
+- Version scheme in the texts: `YY.MM.XY` (before `YY.MM.N`).
+- New shared variable `ifdd_unit_url`, written as `IFDD_UNIT_URL`: ts-core
+  converts a value into the unit of the bounds of its property with the
+  unit service. An installation with ts-api needs a unit instance, and the
+  unit host in `ifdd_proxy_internal_hosts`.
+- Existing instances keep their `.env` (skip list): add `IFDD_UNIT_URL` there;
+  `ifdd-meta update` names it as a new setting.
 
 ## [26.12.11] - 2026-12-11
 

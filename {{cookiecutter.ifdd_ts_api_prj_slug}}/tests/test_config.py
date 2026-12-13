@@ -99,3 +99,14 @@ def test_settings_accept_the_values():
     settings = Settings(**{k: v for k, v in env.items() if k.startswith(("IFDD_", "API_"))})
     assert settings.IFDD_TS_API_PATH == env["IFDD_TS_API_PATH"]
     assert settings.IFDD_TS_MAX_ITEMS == int(env["IFDD_TS_MAX_ITEMS"])
+
+
+def test_the_unit_service_is_set_beside_the_type_service():
+    """ts-core converts a value into the unit of the bounds with the unit service."""
+    from app.settings import Settings
+
+    env = dotenv()
+    assert env["IFDD_UNIT_URL"].startswith(("http://", "https://"))
+    assert not env["IFDD_UNIT_URL"].endswith("/")
+    settings = Settings(**{k: v for k, v in env.items() if k.startswith(("IFDD_", "API_"))})
+    assert settings.IFDD_UNIT_URL == env["IFDD_UNIT_URL"] != env["IFDD_TYPE_URL"]

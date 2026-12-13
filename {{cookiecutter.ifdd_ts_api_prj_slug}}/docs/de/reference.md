@@ -25,6 +25,7 @@ ist.
 | `IFDD_CONTEXT_ROOT` | `{{ cookiecutter.ifdd_context_root }}` | Store-Muster des Entwicklungsbenutzers |
 | `IFDD_TS_VM_URL` | `{{ cookiecutter.ifdd_ts_api_vm_url }}` | VictoriaMetrics |
 | `IFDD_TYPE_URL` | `{{ cookiecutter.ifdd_type_url }}` | type-Dienst |
+| `IFDD_UNIT_URL` | `{{ cookiecutter.ifdd_unit_url }}` | unit-Dienst |
 | `IFDD_TS_MAX_ITEMS` | `{{ cookiecutter.ifdd_ts_api_max_items }}` | Obergrenze je Anfrage |
 
 Weitere Einstellungen von `ifdd-ts-core` mit ihren Standardwerten

@@ -8,9 +8,10 @@
 | Docker with Compose | the API runs as one container |
 | the external networks `{{ cookiecutter.ifdd_proxy_network }}` and `{{ cookiecutter.ifdd_ts_ingest_network }}` | proxy route and calls through the proxy; VictoriaMetrics |
 | a running ifdd-ts instance whose VictoriaMetrics is on `{{ cookiecutter.ifdd_ts_ingest_network }}` | the API stores nothing itself |
-| the proxy lists `{{ cookiecutter.ifdd_ts_host }}`, the Keycloak host and the type host in `ifdd_proxy_internal_hosts` | inside the container these names must lead to Traefik |
+| the proxy lists `{{ cookiecutter.ifdd_ts_host }}`, the Keycloak host, the type host and the unit host in `ifdd_proxy_internal_hosts` | inside the container these names must lead to Traefik |
 | a Keycloak realm `{{ cookiecutter.ifdd_oidc_realm }}` with the client `{{ cookiecutter.ifdd_ts_api_oidc_client_id }}` and its roles | the roles and store patterns of the callers |
 | a type instance below `{{ cookiecutter.ifdd_type_url }}` | the vocabularies every sample is checked against |
+| a unit instance below `{{ cookiecutter.ifdd_unit_url }}` | conversions, when a value comes in another unit than the bounds of its property |
 | `ifdd-ts-core` on PyPI, or the wheel of an unreleased build in `wheels/` | the image installs the runtime, a wheel in `wheels/` first |
 | the CA certificate of the proxy in `certs/` | the image must trust the proxy's certificate |
 

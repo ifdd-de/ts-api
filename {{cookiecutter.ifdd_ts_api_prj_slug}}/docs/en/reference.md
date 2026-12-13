@@ -25,6 +25,7 @@ variable.
 | `IFDD_CONTEXT_ROOT` | `{{ cookiecutter.ifdd_context_root }}` | store pattern of the development user |
 | `IFDD_TS_VM_URL` | `{{ cookiecutter.ifdd_ts_api_vm_url }}` | VictoriaMetrics |
 | `IFDD_TYPE_URL` | `{{ cookiecutter.ifdd_type_url }}` | type service |
+| `IFDD_UNIT_URL` | `{{ cookiecutter.ifdd_unit_url }}` | unit service |
 | `IFDD_TS_MAX_ITEMS` | `{{ cookiecutter.ifdd_ts_api_max_items }}` | limit per request |
 
 Further settings of `ifdd-ts-core` with their defaults (cache times,

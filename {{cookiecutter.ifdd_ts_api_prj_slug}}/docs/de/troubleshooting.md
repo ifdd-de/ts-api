@@ -11,6 +11,7 @@
 | 422 `... is not below the type service` | `ifdd_property` muss mit `{{ cookiecutter.ifdd_type_url }}/` beginnen |
 | 422 `defines no property` | dem Vokabular dieses Namensraums im type-Dienst fehlt die Eigenschaft; nach einer Änderung gilt es noch `IFDD_TS_VOCABULARY_CACHE_TTL` Sekunden |
 | 422 `unit ... is not applicable` | eine der `qudt:applicableUnit` der Eigenschaft verwenden |
+| 422 `no conversion for` / 502 `units ...` | dem unit-Dienst fehlt die Umrechnung der Einheit, oder er ist nicht erreichbar; nur nötig, wenn die Einheit von der Einheit der Grenzen (`qudt:hasUnit`) abweicht |
 | 422 `has no offset` / `finer than a millisecond` | ISO 8601 mit `Z` oder `+hh:mm` senden, höchstens drei Nachkommastellen |
 | 502 `VictoriaMetrics ...` | VictoriaMetrics ist unter `{{ cookiecutter.ifdd_ts_api_vm_url }}` nicht erreichbar: Läuft die ifdd-ts-Instanz und hängt sie in `{{ cookiecutter.ifdd_ts_ingest_network }}`? |
 | 502 `vocabulary ...` | der type-Dienst ist nicht erreichbar oder antwortet mit einem Fehler |

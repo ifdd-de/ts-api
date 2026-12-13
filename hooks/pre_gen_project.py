@@ -27,6 +27,7 @@ values = {
     "ifdd_proxy_network": "{{ cookiecutter.ifdd_proxy_network }}",
     "ifdd_oidc_realm": "{{ cookiecutter.ifdd_oidc_realm }}",
     "ifdd_type_url": "{{ cookiecutter.ifdd_type_url }}",
+    "ifdd_unit_url": "{{ cookiecutter.ifdd_unit_url }}",
     "ifdd_context_root": "{{ cookiecutter.ifdd_context_root }}",
     "ifdd_registry_url": "{{ cookiecutter.ifdd_registry_url }}",
 }
@@ -56,6 +57,7 @@ rules = {
     "ifdd_proxy_network": (NAME, "a Docker network name"),
     "ifdd_oidc_realm": (r"https://[^\s/]+(/[^\s]*[^\s/])?", "the https URL of the realm, no trailing slash"),
     "ifdd_type_url": (URL, "an http(s) URL without trailing slash"),
+    "ifdd_unit_url": (URL, "an http(s) URL without trailing slash"),
     "ifdd_context_root": (rf"{LABEL}(\.{LABEL})+", "at least two lower-case labels, e.g. ifdd.de"),
     "ifdd_registry_url": (r"[^\s]+", "an image registry prefix"),
 }
